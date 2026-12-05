@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dannie Akmar Ujang | Cybersecurity, Cloud & Automation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-emerald-500 selection:text-slate-950">
+
+    <!-- Header / Nav -->
+    <header class="border-b border-slate-800/80 bg-slate-950/80 backdrop-blur sticky top-0 z-20">
+        <div class="max-w-4xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="font-bold tracking-tight text-white">Dannie Akmar Ujang</a>
+            <nav class="flex gap-6 text-sm text-slate-400">
+                <a href="#projects" class="hover:text-emerald-400 transition">Projects</a>
+                <a href="#skills" class="hover:text-emerald-400 transition">Skills</a>
+                <a href="https://github.com/dannieujang" target="_blank" class="hover:text-white transition">GitHub &nearr;</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-6 py-16 space-y-20">
+
+        <!-- Hero Section -->
+        <section class="space-y-5">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-950/60 border border-emerald-800/60 text-emerald-300 text-xs font-medium">
+                <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+                Kuching, Sarawak &bull; CS Graduate (UNIMAS)
+            </div>
+            <h1 class="text-3xl sm:text-5xl font-bold tracking-tight text-white leading-tight">
+                Building lightweight security tools, cloud labs, and operational automation.
+            </h1>
+            <p class="text-slate-400 text-base sm:text-lg max-w-2xl leading-relaxed">
+                Computer Science graduate (Computational Science) working in IT Operations. Focused on defensive security telemetry, Linux/cloud infrastructure, and eliminating repetitive manual workflows with Python and scripting.
+            </p>
+            <div class="flex flex-wrap gap-3 pt-2">
+                <a href="#projects" class="bg-emerald-600 hover:bg-emerald-500 text-white font-medium px-5 py-2.5 rounded-lg text-sm transition">
+                    View Projects
+                </a>
+                <a href="https://github.com/dannieujang" target="_blank" class="bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-medium px-5 py-2.5 rounded-lg text-sm transition">
+                    GitHub Profile
+                </a>
+            </div>
+        </section>
+
+        <!-- Featured Projects -->
+        <section id="projects" class="space-y-6">
+            <div class="border-b border-slate-800 pb-3">
+                <h2 class="text-xl font-bold text-white">Featured Projects</h2>
+                <p class="text-sm text-slate-400">Open-source security tooling, cloud detection labs, and automation.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <!-- Project 1: SME Guard -->
+                <article class="bg-slate-900/70 border border-slate-800 rounded-xl p-6 flex flex-col justify-between hover:border-slate-700 transition">
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs font-mono text-emerald-400">CYBERSECURITY / PYTHON</span>
+                            <span class="text-xs bg-slate-800 text-slate-300 px-2 py-0.5 rounded">v2.0</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">SME Guard Honeypot</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Self-hosted WordPress web decoy and threat dashboard built for SMEs. Captures and classifies SQLi, XSS, brute-force, and scanner probes in real time using SQLite WAL mode, cached GeoIP enrichment, and Docker Compose isolation.
+                        </p>
+                    </div>
+                    <div class="pt-5 mt-5 border-t border-slate-800/80 flex items-center justify-between text-xs">
+                        <span class="text-slate-500 font-mono">Python &bull; Flask &bull; SQLite &bull; Docker</span>
+                        <a href="https://github.com/dannieujang/sme-guard" target="_blank" class="text-emerald-400 hover:underline font-medium">
+                            Source Code &rarr;
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 2: Cloud SOC Lab -->
+                <article class="bg-slate-900/70 border border-slate-800 rounded-xl p-6 flex flex-col justify-between hover:border-slate-700 transition">
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs font-mono text-sky-400">SIEM / CLOUD SECURITY</span>
+                            <span class="text-xs bg-slate-800 text-slate-300 px-2 py-0.5 rounded">Lab</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">3-Node Cloud SOC Lab</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Multi-node SIEM environment deployed on Google Cloud Platform using Wazuh manager/agent telemetry and automated iptables active-response firewall rules to detect and block SSH brute-force attacks in real time.
+                        </p>
+                    </div>
+                    <div class="pt-5 mt-5 border-t border-slate-800/80 flex items-center justify-between text-xs">
+                        <span class="text-slate-500 font-mono">Wazuh &bull; Linux &bull; iptables &bull; GCP</span>
+                        <span class="text-slate-500">Repo Coming Next</span>
+                    </div>
+                </article>
+
+                <!-- Project 3: Server Log Heatmap & Bottleneck Analyzer -->
+                <article class="bg-slate-900/70 border border-slate-800 rounded-xl p-6 flex flex-col justify-between hover:border-slate-700 transition">
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs font-mono text-amber-400">DATA &amp; INFRASTRUCTURE</span>
+                            <span class="text-xs bg-slate-800 text-slate-300 px-2 py-0.5 rounded">Python</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Automated Server Log Analyzer</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Python log-parsing pipeline built during cloud infrastructure internship to process multi-server Linux/Zimbra telemetry, generate peak-load heatmaps, and isolate I/O wait and memory bottlenecks.
+                        </p>
+                    </div>
+                    <div class="pt-5 mt-5 border-t border-slate-800/80 flex items-center justify-between text-xs">
+                        <span class="text-slate-500 font-mono">Python &bull; Pandas &bull; Matplotlib &bull; Linux</span>
+                        <span class="text-slate-500">Case Study</span>
+                    </div>
+                </article>
+
+                <!-- Project 4: Operational Reporting & Audit Automation -->
+                <article class="bg-slate-900/70 border border-slate-800 rounded-xl p-6 flex flex-col justify-between hover:border-slate-700 transition">
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs font-mono text-purple-400">WORKFLOW AUTOMATION</span>
+                            <span class="text-xs bg-slate-800 text-slate-300 px-2 py-0.5 rounded">Internal Tools</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">IT Operations &amp; Excel Automation Suite</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Collection of Python, Windows Batch, and VBScript utilities automating end-of-day report sorting, statistical Excel workbook compilation, hardware asset audits, and local offline display tools.
+                        </p>
+                    </div>
+                    <div class="pt-5 mt-5 border-t border-slate-800/80 flex items-center justify-between text-xs">
+                        <span class="text-slate-500 font-mono">Python &bull; OpenPyXL &bull; Batch &bull; VBScript</span>
+                        <span class="text-slate-500">Production Tooling</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Skills & Stack -->
+        <section id="skills" class="space-y-6">
+            <div class="border-b border-slate-800 pb-3">
+                <h2 class="text-xl font-bold text-white">Technical Stack</h2>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 text-sm">
+                <div class="space-y-2">
+                    <h3 class="font-semibold text-slate-200">Security &amp; Monitoring</h3>
+                    <ul class="text-slate-400 space-y-1">
+                        <li>Wazuh SIEM &amp; Active Response</li>
+                        <li>Web Honeypots &amp; Log Analysis</li>
+                        <li>Linux Firewalling (iptables)</li>
+                        <li>Grafana Infrastructure Monitoring</li>
+                    </ul>
+                </div>
+                <div class="space-y-2">
+                    <h3 class="font-semibold text-slate-200">Development &amp; Scripting</h3>
+                    <ul class="text-slate-400 space-y-1">
+                        <li>Python (Flask, Pandas, OpenPyXL)</li>
+                        <li>SQLite &amp; SQL</li>
+                        <li>Windows Batch &amp; VBScript</li>
+                        <li>HTML, Tailwind CSS, Git</li>
+                    </ul>
+                </div>
+                <div class="space-y-2">
+                    <h3 class="font-semibold text-slate-200">Systems &amp; Cloud</h3>
+                    <ul class="text-slate-400 space-y-1">
+                        <li>Linux Administration (Ubuntu)</li>
+                        <li>Google Cloud Platform (Compute Engine)</li>
+                        <li>Docker &amp; Docker Compose</li>
+                        <li>Server Backups &amp; Network Diagnostics</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="border-t border-slate-800/80 py-8 text-center text-xs text-slate-500">
+        Built with HTML &amp; Tailwind CSS &bull; Hosted on GitHub Pages
+    </footer>
+
+</body>
+</html>
